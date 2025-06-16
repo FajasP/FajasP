@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @FajasP
 - 👀 I’m interested in Computers
-- 🌱 I’m currently learning Web Development and Cyber Security
+- 🌱 I’m currently learning.
 - 💞️ I’m looking to collaborate on anyone who is passionate to work with me
 - 📫 How to reach me fajaspariyarath335@gmail.com
 - 😄 Pronouns: He
