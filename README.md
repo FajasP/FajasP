@@ -4,7 +4,7 @@
 - 💞️ I’m looking to collaborate on anyone who is passionate to work with me
 - 📫 How to reach me fajaspariyarath335@gmail.com
 - 😄 Pronouns: He
-- ⚡ Fun fact: Started coding at 10 and got addicted
+- ⚡ Fun fact:
 
 <!---
 FajasP/FajasP is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
