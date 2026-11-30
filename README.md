@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @FajasP
+- 👋 Hi, I’m @Fajas Pariyarath
 - 👀 I’m interested in Computers
 - 🌱 I’m currently learning.
 - 💞️ I’m looking to collaborate on anyone who is passionate to work with me
